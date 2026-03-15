@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: restful_swagger
+  datasource:
+    username: root
+    password: r123
+    url: jdbc:mysql://localhost:3307/db?createDatabaseIfNotExist=true&ssl=false
+  jpa:
+    hibernate:
+      ddl-auto: update
+      
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
